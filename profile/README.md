@@ -3,6 +3,11 @@
      ticketwavehq.com's lib/practices.ts word for word. Later the same day: the seven
      new repositories, and both contact rows to hello@, as the privacy notice and
      /security give it (security@ does not exist yet; privacy@ is in no record).
+     2026-12-11: VerySEOly was renamed Dacros on 2026-12-08 (governance ADR-0059) and
+     is the Digital practice's brand, with "formerly VerySEOly" kept for continuity.
+     The old Dacros row (managed IT, cabling, cyber and GDPR services) went: that
+     Dacros has sold no services since ADR-0056 (2026-11-29). Custodiance, listed as
+     a pilot, was retired on 2026-11-28 (ADR-0054) and is no longer named.
      https://github.com/TicketWaveHQ
      Source: github.com/TicketWaveHQ/.github/profile/README.md
 
@@ -58,17 +63,14 @@ A practice is a capability and a brand is a shop front.
 
 | Practice | Promise | Sold through |
 |---|---|---|
-| **Digital** | Acquire, convert and retain customers, and create the visual and media assets they judge a business by | [VerySEOly](https://veryseoly.com): websites, search and the marketing systems behind them, built and run for UK businesses, and photography, video, brand identity and social content as its creative production |
-| **Technology support and maintenance** | Support, maintain, integrate and secure the technology a business or a home depends on | [JorTech](https://www.jortech.co.uk): repairs and tech help for homes and small offices, at your door or online, and event tech and live streaming · [Dacros](https://dacros.com): managed IT, business email, networks, telecoms and data cabling, and security reviews, Cyber Essentials readiness, email-fraud protection, and UK GDPR and DPIA support, for businesses |
+| **Digital** | Acquire, convert and retain customers | [Dacros](https://dacros.com), formerly VerySEOly: websites, search, and the marketing and business systems behind them, built and run for UK businesses |
+| **Technology support and maintenance** | Support, maintain, integrate and secure the technology a business or a home depends on | [JorTech](https://www.jortech.co.uk): repairs and tech help for homes and small offices, at your door or online, and event tech and live streaming |
 
 Integrations between business systems, database and platform migrations, Odoo
 implementation, white-label delivery, security audits of deployed systems,
 vendor review, disaster-recovery planning, technical due diligence and the
 [fractional CTO](https://ticketwavehq.com/fractional-cto) retainer are contracted
 with TicketWave HQ directly.
-
-**[Custodiance](https://custodiance.com)**, the fourth trading name, is a pilot for regulated practices:
-law firms, accountancy practices, clinics and schools. Its own site describes what it sells.
 
 ---
 
