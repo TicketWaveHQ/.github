@@ -58,8 +58,8 @@ A practice is a capability and a brand is a shop front.
 
 | Practice | Promise | Sold through |
 |---|---|---|
-| **Digital** | Acquire, convert and retain customers, and create the visual and media assets they judge a business by | [VerySEOly](https://veryseoly.com): websites, search and the marketing systems behind them, built and run for UK businesses, and photography, video, brand identity and social content as its creative production |
-| **Technology support and maintenance** | Support, maintain, integrate and secure the technology a business or a home depends on | [JorTech](https://www.jortech.co.uk): repairs and tech help for homes and small offices, at your door or online, and event tech and live streaming · [Dacros](https://dacros.com): managed IT, business email, networks, telecoms and data cabling, and security reviews, Cyber Essentials readiness, email-fraud protection, and UK GDPR and DPIA support, for businesses |
+| **Digital** | Acquire, convert and retain customers, and create the visual and media assets they judge a business by | [Dacros](https://dacros.com) (formerly VerySEOly): websites and business systems, built and run for UK businesses, with search and website care |
+| **Technology support and maintenance** | Support, maintain, integrate and secure the technology a business or a home depends on | [JorTech](https://www.jortech.co.uk): repairs and tech help for homes and small offices, at your door or online, and event tech and live streaming |
 
 Integrations between business systems, database and platform migrations, Odoo
 implementation, white-label delivery, security audits of deployed systems,
