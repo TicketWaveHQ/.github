@@ -4,7 +4,7 @@ Where to go, depending on what you need.
 
 | What you need | Where to go |
 |---|---|
-| Work with one of our practices | [ticketwavehq.com/contact](https://ticketwavehq.com/contact), or the practice's own site: [VerySEOly](https://veryseoly.com), [JorTech](https://www.jortech.co.uk) or [Dacros](https://dacros.com) |
+| Work with one of our practices | [ticketwavehq.com/contact](https://ticketwavehq.com/contact), or the practice's own site: [Dacros](https://dacros.com) (formerly VerySEOly) or [JorTech](https://www.jortech.co.uk) |
 | Help with the TicketWave booking, ordering or ticketing platform | Reply to your most recent TicketWave email, or write to `hello@ticketwavehq.com` |
 | A problem with one of the public repositories in this organisation | Open an issue on that repository |
 | The TicketWave API specification | It now lives at [TicketWave-IP/openapi-spec](https://github.com/TicketWave-IP/openapi-spec) |
