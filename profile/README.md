@@ -8,6 +8,11 @@
      The old Dacros row (managed IT, cabling, cyber and GDPR services) went: that
      Dacros has sold no services since ADR-0056 (2026-11-29). Custodiance, listed as
      a pilot, was retired on 2026-11-28 (ADR-0054) and is no longer named.
+     2026-12-14 (brands and ventures audit, github F1 and F5): the "UK and EEA
+     infrastructure" lines and the Hosting badge went, as TicketWaveHQ/dacros
+     AGENTS.md rules ("No 'UK and EU by default'": the sites run on Vercel). While
+     ticketwavehq.com is down (INC-11), company links point at dacros.com/about;
+     put them back when the site returns.
      https://github.com/TicketWaveHQ
      Source: github.com/TicketWaveHQ/.github/profile/README.md
 
@@ -36,14 +41,13 @@
 
 **Governed digital operations for UK businesses.**
 
-Two practices under one accountable CTO, on UK and EEA infrastructure,
+Two practices under one accountable CTO,
 against controls published before you sign rather than described after you ask.
 
 [![Companies House](https://img.shields.io/badge/Companies%20House-17143167-d6d3e0?style=flat-square&labelColor=0b0620)](https://find-and-update.company-information.service.gov.uk/company/17143167)
-[![Hosting](https://img.shields.io/badge/Hosting-UK%20%2B%20EEA-3dff8e?style=flat-square&labelColor=0b0620)](https://ticketwavehq.com/sovereignty)
-[![Sub-processors](https://img.shields.io/badge/Sub%E2%80%91processors-published-3dff8e?style=flat-square&labelColor=0b0620)](https://ticketwavehq.com/data-processors)
+[![Sub-processors](https://img.shields.io/badge/Sub%E2%80%91processors-published-3dff8e?style=flat-square&labelColor=0b0620)](https://dacros.com/sub-processors)
 
-[**ticketwavehq.com**](https://ticketwavehq.com) · [**Practices**](https://ticketwavehq.com/practices) · [**Governance**](https://ticketwavehq.com/governance) · [**Contact**](https://ticketwavehq.com/contact)
+[**About the company**](https://dacros.com/about) · [**Practices**](#what-this-company-is) · [**Governance**](https://ticketwavehq.com/governance) · [**Contact**](#contact)
 
 </div>
 
@@ -100,15 +104,11 @@ and backups.
 
 ## How we run
 
-**UK and EEA infrastructure by default.** Anything outside it requires a written
-exception with a named owner and an expiry date. Undocumented is not one of the
-available options, because it means nobody ever decided.
-
-**The exceptions are published**, not buried. Every processor is named at
-[/data-processors](https://ticketwavehq.com/data-processors) with its region and
-its data protection agreement, including the ones outside the EEA and the reason
-each is there. A sovereignty claim with no exception list is not one anyone
-experienced will believe.
+**Where each part runs is written down.** The sites are hosted on Vercel, a US
+company, so nothing here calls the service UK or EU hosted. Every provider is
+named on [Dacros's sub-processor page](https://dacros.com/sub-processors) with
+what it does and where it runs, the US companies and the safeguard for each
+included.
 
 **Nineteen registers**, named individually at
 [/governance](https://ticketwavehq.com/governance): entities, intercompany
