@@ -10,11 +10,12 @@ same thing, so that a repository's Security tab and the website cannot disagree.
 
 ## How to report
 
-Email **security@ticketwavehq.com** with enough detail to reproduce the issue.
-Please do not report it through GitHub issues, pull requests or social media.
+Email **hello@ticketwavehq.com** with enough detail to reproduce the issue, and
+say in the subject that it is a security report. Please do not report it through
+GitHub issues, pull requests or social media.
 
-We acknowledge within two working days and aim to give a substantive response
-within seven.
+We will acknowledge it and say what we intend to do. We do not publish a response
+time, because nobody measures one, and an unmeasured number is not a commitment.
 
 ## Good faith
 
@@ -33,4 +34,4 @@ terms.
 
 ---
 
-*Last updated 2026-10-07 · TicketWave HQ Ltd · Companies House [17143167](https://find-and-update.company-information.service.gov.uk/company/17143167) · England & Wales*
+*Last updated 2026-12-29 · TicketWave HQ Ltd · Companies House [17143167](https://find-and-update.company-information.service.gov.uk/company/17143167) · England & Wales*

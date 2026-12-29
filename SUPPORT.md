@@ -4,15 +4,16 @@ Where to go, depending on what you need.
 
 | What you need | Where to go |
 |---|---|
-| Work with one of our practices | [ticketwavehq.com/contact](https://ticketwavehq.com/contact), or the practice's own site: [Dacros](https://dacros.com) (formerly VerySEOly) or [JorTech](https://www.jortech.co.uk) |
-| Help with the TicketWave booking, ordering or ticketing platform | Reply to your most recent TicketWave email, or write to `hello@ticketwavehq.com` |
+| Work with the company or one of its brands | [ticketwavehq.com/contact](https://ticketwavehq.com/contact), or the brand's own site: [Dacros](https://dacros.com) (formerly VerySEOly), [JorVision](https://www.jorvision.com) or [JorTech](https://www.jortech.co.uk) |
+| Help with Stubkin, the ticketing product (formerly TicketWave) | Reply to your most recent email from it, or write to `hello@ticketwavehq.com` |
 | A problem with one of the public repositories in this organisation | Open an issue on that repository |
-| The TicketWave API specification | It now lives at [TicketWave-IP/openapi-spec](https://github.com/TicketWave-IP/openapi-spec) |
+| The Stubkin API specification (formerly the TicketWave API) | It lives at [TicketWave-IP/openapi-spec](https://github.com/TicketWave-IP/openapi-spec) |
 
 ## I think I have found a security vulnerability
 
-**Do not open a public issue.** Email `security@ticketwavehq.com`, as set out in
-[SECURITY.md](SECURITY.md). We acknowledge within two working days.
+**Do not open a public issue.** Email `hello@ticketwavehq.com` and say in the
+subject that it is a security report, as set out in [SECURITY.md](SECURITY.md).
+We will acknowledge it and say what we intend to do.
 
 ## I want to report a code-of-conduct violation
 

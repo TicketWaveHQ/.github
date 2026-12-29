@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the suggestion. For anything non-trivial, please open the issue and discuss approach before opening a pull request — we would rather agree direction first.
+        Thanks for the suggestion. For anything non-trivial, please open the issue and discuss approach before opening a pull request: we would rather agree direction first.
   - type: input
     id: repo
     attributes:
