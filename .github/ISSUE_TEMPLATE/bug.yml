@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for taking the time to file a bug report.
 
-        **Do not use this template for security issues.** Security reports go to `security@ticketwavehq.com` per [SECURITY.md](https://github.com/TicketWaveHQ/.github/blob/main/SECURITY.md).
+        **Do not use this template for security issues.** Security reports go to `hello@ticketwavehq.com` per [SECURITY.md](https://github.com/TicketWaveHQ/.github/blob/main/SECURITY.md).
   - type: input
     id: repo
     attributes:
@@ -42,7 +42,7 @@ body:
     id: reproduce
     attributes:
       label: Steps to reproduce
-      description: Minimal repro — commands, payloads, environment details.
+      description: "Minimal repro: commands, payloads, environment details."
       placeholder: |
         1. ...
         2. ...
@@ -64,7 +64,7 @@ body:
       options:
         - label: I have searched existing issues and could not find a duplicate.
           required: true
-        - label: This is not a security vulnerability (those go to `security@ticketwavehq.com`).
+        - label: This is not a security vulnerability (those go to `hello@ticketwavehq.com`).
           required: true
         - label: I agree to follow the project's [Code of Conduct](https://github.com/TicketWaveHQ/.github/blob/main/CODE_OF_CONDUCT.md).
           required: true

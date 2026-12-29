@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/TicketWaveHQ/.github/blob/main/SECURITY.md
     about: Please do not open a public issue for a vulnerability. The security policy explains how to report it privately.
   - name: Work with TicketWave HQ
-    url: https://dacros.com/about
+    url: https://ticketwavehq.com/contact
     about: Questions about our services go to the company, not to these repositories.

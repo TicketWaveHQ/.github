@@ -13,6 +13,14 @@
      AGENTS.md rules ("No 'UK and EU by default'": the sites run on Vercel). While
      ticketwavehq.com is down (INC-11), company links point at dacros.com/about;
      put them back when the site returns.
+     2026-12-29: the site is back (rebuilt, live since 22 December 2026), so the
+     company links point at ticketwavehq.com again. The page follows the site as
+     it reads today (TicketWaveHQ/ticketwavehq at main, lib/home.ts, practices.ts,
+     publishing.ts, governance.ts, and the live pages read that day): Brand and
+     Technology, with JorVision under Brand (governance ADR-0063, 2026-12-22);
+     Publishing, the company's own directories and guides, as a third practice
+     (ADR-0066); Odoo work named as Dacros's, not the company's direct line;
+     twenty-one registers; the sub-processors link to the company's own page.
      https://github.com/TicketWaveHQ
      Source: github.com/TicketWaveHQ/.github/profile/README.md
 
@@ -39,15 +47,15 @@
 
 # TicketWave HQ
 
-**Governed digital operations for UK businesses.**
+**Brand and technology for UK businesses and homes, and the record of how we run them.**
 
-Two practices under one accountable CTO,
-against controls published before you sign rather than described after you ask.
+TicketWave HQ Ltd is one registered company. It sells two kinds of work, brand and technology,
+mostly through three trading names: Dacros (formerly VerySEOly), JorTech and JorVision.
 
 [![Companies House](https://img.shields.io/badge/Companies%20House-17143167-d6d3e0?style=flat-square&labelColor=0b0620)](https://find-and-update.company-information.service.gov.uk/company/17143167)
-[![Sub-processors](https://img.shields.io/badge/Sub%E2%80%91processors-published-3dff8e?style=flat-square&labelColor=0b0620)](https://dacros.com/sub-processors)
+[![Sub-processors](https://img.shields.io/badge/Sub%E2%80%91processors-published-3dff8e?style=flat-square&labelColor=0b0620)](https://ticketwavehq.com/data-processors)
 
-[**About the company**](https://dacros.com/about) · [**Practices**](#what-this-company-is) · [**Governance**](https://ticketwavehq.com/governance) · [**Contact**](#contact)
+[**About the company**](https://ticketwavehq.com/about) · [**Practices**](https://ticketwavehq.com/practices) · [**Governance**](https://ticketwavehq.com/governance) · [**Contact**](#contact)
 
 </div>
 
@@ -59,22 +67,24 @@ against controls published before you sign rather than described after you ask.
 England and Wales, number **17143167**.
 
 It sells consulting, implementation, agency delivery and managed services
-through two client-facing practices (since 8 November 2026). It sits in a wider
-group of which it is, for now, the only incorporated company. The rest of the
-group is planned rather than registered.
+through two client-facing practices, Brand and Technology. A third practice,
+Publishing, is the company's own directories and guides, and is not work sold
+to clients. The company sits in a wider group of which it is, for now, the only
+incorporated company. The rest of the group is planned rather than registered.
 
 A practice is a capability and a brand is a shop front.
 
 | Practice | Promise | Sold through |
 |---|---|---|
-| **Digital** | Acquire, convert and retain customers | [Dacros](https://dacros.com), formerly VerySEOly: websites, search, and the marketing and business systems behind them, built and run for UK businesses |
-| **Technology support and maintenance** | Support, maintain, integrate and secure the technology a business or a home depends on | [JorTech](https://www.jortech.co.uk): repairs and tech help for homes and small offices, at your door or online, and event tech and live streaming |
+| **Brand** | How a business looks, how customers find it, and how it wins and keeps them | [Dacros](https://dacros.com), formerly VerySEOly: websites, search, and the marketing and business systems behind them, built and run for UK businesses. [JorVision](https://www.jorvision.com): photography, video and graphic design, every commission quoted on request |
+| **Technology** | Support, maintain, integrate and secure the technology a business or a home depends on | [JorTech](https://www.jortech.co.uk): repairs and tech help for homes and small offices, at your door or online, and event tech and live streaming |
+| **[Publishing](https://ticketwavehq.com/practices/publishing)** | The company's own directories and guides, each under its own name | Not sold to clients. The sites are listed at [github.com/TicketWave-Ventures](https://github.com/TicketWave-Ventures) |
 
-Integrations between business systems, database and platform migrations, Odoo
-implementation, white-label delivery, security audits of deployed systems,
-vendor review, disaster-recovery planning, technical due diligence and the
+Integrations between business systems, database and platform migrations,
+white-label delivery, security audits of deployed systems, vendor review,
+disaster-recovery planning, technical due diligence and the
 [fractional CTO](https://ticketwavehq.com/fractional-cto) retainer are contracted
-with TicketWave HQ directly.
+with TicketWave HQ directly. Business systems on Odoo are Dacros work.
 
 ---
 
@@ -104,18 +114,25 @@ and backups.
 
 ## How we run
 
-**Where each part runs is written down.** The sites are hosted on Vercel, a US
-company, so nothing here calls the service UK or EU hosted. Every provider is
-named on [Dacros's sub-processor page](https://dacros.com/sub-processors) with
-what it does and where it runs, the US companies and the safeguard for each
-included.
+**Where each part runs is written down.** The company site runs on a server the
+company administers, at OVHcloud in France. The brand sites are hosted on Vercel,
+a US company, so nothing here calls the service UK or EU hosted. The processors
+behind the company site and the company's own operations are on its
+[sub-processors page](https://ticketwavehq.com/data-processors), each with its
+region and the exceptions to the UK and EEA default. Dacros names its own on
+[its sub-processor page](https://dacros.com/sub-processors).
 
-**Nineteen registers**, named individually at
+**Backups are encrypted before they leave the server that makes them**, and
+uploaded to Scaleway in France and to Exoscale in Switzerland. Restores are
+rehearsed on a schedule, onto a second provider, and not assumed to work.
+
+**Twenty-one registers**, named individually at
 [/governance](https://ticketwavehq.com/governance): entities, intercompany
 agreements, transfer pricing, vendors and sub-processors, data processing,
 DPIAs, AI systems, model risk, open-source IP, IP assignment, incidents, product
 portfolio, retention, domains, international transfers, social presence,
-credentials, recovery objectives, and services.
+credentials, recovery objectives, services, legal requirements, and recurring
+costs.
 
 **AI governance treated as operational**, not forthcoming. EU AI Act Article 50
 transparency obligations apply now; where a decision is automated we record

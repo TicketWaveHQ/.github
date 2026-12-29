@@ -2,7 +2,7 @@
 
 This repository hosts the **TicketWave HQ Ltd** organisation profile and org-wide community health files for [github.com/TicketWaveHQ](https://github.com/TicketWaveHQ).
 
-The org-profile page itself is rendered from [`profile/README.md`](profile/README.md) — that is the one to read if you want a tour of what the company does.
+The org-profile page itself is rendered from [`profile/README.md`](profile/README.md): that is the one to read if you want a tour of what the company does.
 
 ## What's in here
 
