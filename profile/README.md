@@ -1,47 +1,4 @@
-<!-- This file renders on the public org page:
-     2026-11-10: five practices became two (ADR-0037, 2026-11-08); the table follows
-     ticketwavehq.com's lib/practices.ts word for word. Later the same day: the seven
-     new repositories, and both contact rows to hello@, as the privacy notice and
-     /security give it (security@ does not exist yet; privacy@ is in no record).
-     2026-12-11: VerySEOly was renamed Dacros on 2026-12-08 (governance ADR-0059) and
-     is the Digital practice's brand, with "formerly VerySEOly" kept for continuity.
-     The old Dacros row (managed IT, cabling, cyber and GDPR services) went: that
-     Dacros has sold no services since ADR-0056 (2026-11-29). Custodiance, listed as
-     a pilot, was retired on 2026-11-28 (ADR-0054) and is no longer named.
-     2026-12-14 (brands and ventures audit, github F1 and F5): the "UK and EEA
-     infrastructure" lines and the Hosting badge went, as TicketWaveHQ/dacros
-     AGENTS.md rules ("No 'UK and EU by default'": the sites run on Vercel). While
-     ticketwavehq.com is down (INC-11), company links point at dacros.com/about;
-     put them back when the site returns.
-     2026-12-29: the site is back (rebuilt, live since 22 December 2026), so the
-     company links point at ticketwavehq.com again. The page follows the site as
-     it reads today (TicketWaveHQ/ticketwavehq at main, lib/home.ts, practices.ts,
-     publishing.ts, governance.ts, and the live pages read that day): Brand and
-     Technology, with JorVision under Brand (governance ADR-0063, 2026-12-22);
-     Publishing, the company's own directories and guides, as a third practice
-     (ADR-0066); Odoo work named as Dacros's, not the company's direct line;
-     twenty-one registers; the sub-processors link to the company's own page.
-     https://github.com/TicketWaveHQ
-     Source: github.com/TicketWaveHQ/.github/profile/README.md
-
-     Rewritten 2026-09-19. The previous version described this company as a
-     white-label commerce and ticketing platform with two product lines, a
-     pricing page and a partner programme. None of that is what TicketWave HQ
-     Ltd is or does.
-
-     It mattered more than an ordinary out-of-date page. GitHub organisation
-     profiles rank, and this one carried a "Platform: live" badge linking
-     straight at ticketwavehq.com, so a high-authority domain was telling
-     search engines precisely the thing the company site had just stopped
-     saying. It also linked to /partners/apply, which 404s, and to /pricing,
-     which redirects to a different product's pricing page.
-
-     Per the group operating model: HQ Ltd sells professional services. The
-     model assigns the commerce and sensing products to IP Ltd, but IP Ltd is
-     planned, not registered, so this page must not say they belong to it
-     (governance ADR-0001: never assert an entity that does not exist). It did
-     say that until 2026-10-07. Keep this page describing the company that
-     owns this org. -->
+<!-- The public page of github.com/TicketWaveHQ. Its history and reasons are in the company's private records. -->
 
 <div align="center">
 
