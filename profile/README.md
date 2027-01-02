@@ -60,6 +60,7 @@ and backups.
 | [`website-care-checklist`](https://github.com/TicketWaveHQ/website-care-checklist) | What ongoing website maintenance should actually include, so a client can check whether they are getting it |
 | [`astro-performance-budget`](https://github.com/TicketWaveHQ/astro-performance-budget) | A performance budget that fails the build rather than filing a warning nobody reads |
 | [`static-csp`](https://github.com/TicketWaveHQ/static-csp) | A hashed Content-Security-Policy for any static build, failing the build on inline handlers and `javascript:` URLs. MIT |
+| [`site-dead-ends`](https://github.com/TicketWaveHQ/site-dead-ends) | Finds what leads nowhere in a built site: dead links and menu anchors, redirect loops, pages nothing links to, and unused media. MIT |
 | [`next-export-strip-js`](https://github.com/TicketWaveHQ/next-export-strip-js) | Removes the Next.js runtime from a static export when no page needs JavaScript, and refuses when one does. MIT |
 | [`pages-to-caddy`](https://github.com/TicketWaveHQ/pages-to-caddy) | Cloudflare Pages and Netlify `_headers` and `_redirects` as Caddyfile rules, refusing any rule it cannot translate exactly. MIT |
 | [`person-entity-check`](https://github.com/TicketWaveHQ/person-entity-check) | Checks that one person's profile pages agree: JSON-LD names, `sameAs` links and canonicals. MIT |
